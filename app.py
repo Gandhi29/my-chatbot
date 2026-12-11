@@ -39,10 +39,10 @@ st.html("""
 <style>
 .stApp {
     background:
-        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.30), transparent 24rem),
-        radial-gradient(circle at 88% 18%, rgba(168, 85, 247, 0.24), transparent 26rem),
-        radial-gradient(circle at 55% 100%, rgba(14, 165, 233, 0.16), transparent 30rem),
-        linear-gradient(145deg, #07111f 0%, #101827 52%, #1a1028 100%);
+        radial-gradient(circle at 12% 8%, rgba(125, 211, 252, 0.38), transparent 24rem),
+        radial-gradient(circle at 88% 18%, rgba(186, 230, 253, 0.42), transparent 26rem),
+        radial-gradient(circle at 55% 100%, rgba(56, 189, 248, 0.24), transparent 30rem),
+        linear-gradient(145deg, #e0f2fe 0%, #bae6fd 52%, #f0f9ff 100%);
 }
 
 .st-key-page_header {
